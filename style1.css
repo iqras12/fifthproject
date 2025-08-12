@@ -1,0 +1,1070 @@
+/* slid -------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+input[type="radio"] {
+    display: none;
+}
+
+.annouc {
+    background-color: #FF66AF;
+    color: #000;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    height: 45px;
+}
+
+.rounder {
+    flex: 1;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+
+.rounds {
+    display: flex;
+    width: 200%;
+    transition: transform 0.5s ease;
+
+}
+
+.round {
+    width: 100%;
+    flex-shrink: 0;
+    font-size: 0.70rem;
+    text-align: center;
+    font-family: sans-serif;
+    letter-spacing: 0.1rem;
+}
+
+.nav-btn {
+    color: #000;
+    padding: 6px 12px;
+    font-size: 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    user-select: none;
+    display: none;
+}
+
+#msg1:checked~.annouc .rounds {
+    transform: translateX(0%);
+}
+
+#msg2:checked~.annouc .rounds {
+    transform: translateX(-100%);
+}
+
+#msg1:checked~.annouc .btn-left,
+#msg1:checked~.annouc .btn-right,
+#msg2:checked~.annouc .btn-left,
+#msg2:checked~.annouc .btn-right {
+    display: block;
+}
+
+/* navbar---------------------------- */
+.nav-cents {
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* .nav-right{
+    float: right;
+} */
+header .navber {
+    /* position: sticky; */
+    top: 0;
+    background-color: #FFFFFF;
+    z-index: 999;
+}
+
+.main-step {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px 0;
+    background-color: #fff;
+    list-style: none;
+    margin: 0;
+}
+
+.main-step li {
+    position: relative;
+}
+
+.main-step li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    padding: 5px 10px;
+    display: block;
+    text-transform: uppercase;
+}
+
+.main-step li a.act,
+.main-step li a:hover {
+    color: #000;
+}
+
+.main-step li a.act::after,
+.main-step li a:hover::after {
+    content: '';
+    display: block;
+    margin: 5px auto 0;
+    width: 100%;
+    height: 2px;
+    background-color: #000;
+}
+
+.drop-cont {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    top: 40px;
+    left: 0;
+    min-width: 160px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #ddd;
+    z-index: 1000;
+    padding: 0;
+    list-style: none;
+}
+
+.drop-cont li a {
+    padding: 10px 15px;
+    white-space: nowrap;
+    color: #333;
+}
+
+.drop-cont li a:hover {
+    background-color: #f0f0f0;
+}
+
+.drop:hover .drop-cont {
+    display: block;
+}
+
+/* section 1--------------------------------- */
+.ban-section {
+    position: relative;
+    width: 100%;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.ban-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding: 30px 0; */
+}
+
+.ban-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+@media (min-width:750px) {
+    .ban-image {
+        padding: 50px 0;
+    }
+}
+
+/* section 2------------------------------ */
+.page {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+    align-items: flex-start;
+}
+
+.image img {
+    max-width: 500px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.details {
+    max-width: 400px;
+    width: 100%;
+    line-height: 2rem;
+}
+
+.per {
+    font-size: 1.5rem;
+    color: #312F31;
+}
+
+.old {
+    text-decoration: line-through;
+    color: rgb(120, 119, 119);
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.new {
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #555454;
+}
+
+.sale {
+    /* background-color: #f2f2f2; */
+    color: #000;
+    font-size: 12px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    border: 0.1rem solid rgb(228, 226, 226);
+    margin-left: 10px;
+}
+
+.pay,
+.note {
+    font-size: 0.2remn;
+    color: #919090;
+    margin-top: 10px;
+}
+
+.icon {
+    background-color: #5a31f4;
+    color: white;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-left: 5px;
+}
+
+.learn {
+    text-decoration: underline;
+    color: #898989;
+}
+
+label {
+    display: block;
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 15px;
+    margin-bottom: 6px;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.quenty {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+.quenty input {
+    width: 200px;
+    text-align: center;
+    font-size: 20px;
+    margin: 0 8px;
+    letter-spacing: 1rem;
+    border: 1px solid #ccc;
+    height: 50px;
+}
+
+.card {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    border: 0.1rem solid black;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.pay-button {
+    width: 100%;
+    background-color: #5a31f4;
+    color: white;
+    padding: 14px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.more {
+    text-align: center;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .page {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .details {
+        max-width: 100%;
+    }
+}
+
+/* section 3----------------------------- */
+.her {
+    background-image: url('https://cdn.shopify.com/s/files/1/0742/1506/3775/files/minx_accents_banner_1_a444fb91-b68a-48a6-b4f4-d44a3ec30f8a.png?v=1739432853');
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 80px 40px;
+    position: relative;
+    color: #000;
+}
+
+.hero {
+    max-width: 700px;
+    color: #000;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    /* padding: -10px; */
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+}
+
+.tab {
+    background-color: #DF3a8F;
+    color: #fff;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: background 0.3s ease;
+
+}
+
+.tab:hover {
+    background-color: transparent;
+    border: 0.1rem solid white;
+}
+
+.tab .sht {
+    margin-left: 8px;
+}
+
+@media (max-width:600px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+}
+
+/* section 4------------------------------ */
+.p1 {
+    font-size: 3rem;
+    margin: 50px;
+    text-align: center;
+}
+
+.lock {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 150px;
+    padding: 50px;
+}
+
+.lock img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+    box-shadow: 0.4s ease;
+
+}
+
+.lock img:hover {
+    transform: translateY(10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+}
+
+h1 {
+    font-size: 5rem;
+    margin: 50px;
+    text-align: center;
+    text-transform: uppercase;
+
+}
+
+.seat {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    padding: 20px;
+}
+
+/* section 5------------------------------------ */
+.caps {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    padding: 40px;
+    gap: 30px;
+    background-color: #ffffff;
+    margin: 50px;
+}
+
+.caps-1 {
+    flex: 1;
+    background-image: url('https://cdn.shopify.com/s/files/1/0742/1506/3775/files/minx_accents_banner.png?v=1738825417');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.caps-2 {
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.caps-2 h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.caps-2 p {
+    font-size: 1em;
+    margin-bottom: 15px;
+}
+
+.caps-2 button {
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #FF64B4;
+    border: 0.1rem solid white;
+    border-radius: 8px;
+    color: #120109;
+    cursor: pointer;
+
+}
+
+.caps-2 button:hover {
+    background-color: #120109;
+}
+
+.caps-3 {
+    flex: 2;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+.caps-4 {
+    background-color: #FFFFFF;
+    width: 100%;
+    max-width: 220px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.caps-4 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.caps-5 {
+    padding: 15px;
+    text-align: center;
+}
+
+.caps-5 h2 {
+    font-size: 1em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.caps-5 p {
+    color: red;
+    margin-bottom: 15px;
+}
+
+.caps-6 {
+    background-color: #333333;
+    color: white;
+    padding: 10px 0;
+    font-size: 14px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.caps-6:hover {
+    background-color: #616161;
+}
+
+/* section 6------------------------------------ */
+.most {
+    text-align: center;
+    font-size: 2rem;
+    padding: 50px 0;
+    font-family: my;
+}
+
+@font-face {
+    font-family: my;
+    src: url(assest/font/my\ font.ttf);
+}
+
+.caps-30 {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.a1 {
+    color: red;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.a2 {
+    text-decoration: line-through;
+}
+
+/* section 7----------------------------------- */
+.ctrl {
+    background-image: url('https://cdn.shopify.com/s/files/1/0742/1506/3775/files/minx_accents_banner.png?v=1738825417');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px;
+    min-height: 160vh;
+
+
+}
+
+.ctrl-1 {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.ctrl-1 .ctrl-3 {
+    flex: 1;
+    min-width: 400px;
+}
+
+.ctrl-1 h1 {
+    font-size: 2.9rem;
+    color: rgb(188, 41, 233);
+    letter-spacing: 0.2rem;
+    text-transform: capitalize;
+}
+
+.ctrl-1 .sp {
+    font-size: 1.2rem;
+    line-height: 1.6;
+}
+
+.ctrl-1 img.ctrl-2 {
+    width: 400px;
+    height: auto;
+    flex-shrink: 0;
+}
+
+.ctrl-4 {
+    margin-left: -500px;
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.ctrl-4 img {
+    width: 270px;
+    height: auto;
+    float: left;
+}
+
+@media (max-width:768px) {
+    .ctrl-1 {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .ctrl-1 h1 {
+        font-size: 3rem;
+    }
+
+    .ctrl-1 img.ctrl-2,
+    .ctrl-4 img {
+        width: 100%;
+        max-width: 300px;
+    }
+
+}
+
+/* section 8------------------------------------------- */
+.alt {
+    background-image: url('https://cdn.shopify.com/s/files/1/0742/1506/3775/files/minx_accents_banner.png?v=1738825417');
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px;
+    min-height: 130vh;
+    text-align: center;
+    padding: 40px;
+}
+
+.alt-1 {
+    font-size: 3rem;
+    text-transform: uppercase;
+    line-height: 4rem;
+    color: #272626;
+}
+
+.alt img {
+    max-width: 400px;
+    height: auto;
+    display: inline-block;
+    margin: 30px;
+}
+
+/* section 9----------------------------------------- */
+.contaier {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 30px;
+}
+
+.faq {
+    flex: 1;
+    margin: 20px;
+}
+
+.faq h2 {
+    margin-bottom: 15px;
+}
+
+.item {
+    background-color: #E3ACD7;
+    border: 1px solid #ccc;
+    padding: 15px;
+    /* border-radius: 6px; */
+    transition: background-color 0.3s;
+    max-width: 500px;
+}
+
+.item:hover {
+    background-color: #E3ACD7;
+}
+
+.from {
+    flex: 1;
+}
+
+.from h2 {
+    margin-bottom: 15px;
+}
+
+.from form {
+    display: flex;
+    flex-direction: column;
+}
+
+.from input {
+    /* margin-bottom: 30px; */
+    padding: 15px;
+    border: 1px solid #150202;
+    border-radius: 5px;
+
+}
+
+.from textarea {
+    margin-bottom: 30px;
+    padding: 50px;
+    border: 1px solid #140303;
+    border-radius: 5px;
+}
+
+.from button {
+    width: 150px;
+    height: 65px;
+    background-color: #E9B0DE;
+    color: black;
+    border: 0.1rem solid black;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.from button:hover {
+    background-color: #E9B0DE;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+
+}
+
+@media (max-width: 768px) {
+    .contaier {
+        flex-direction: column;
+
+    }
+}
+
+/* section 10---------------------------------------- */
+ .arts {
+    overflow: hidden;
+    position: relative;
+    padding: 20px;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;      
+
+}
+
+.box-1 {
+    font-size: 1.5rem;
+    text-align: center;
+    margin: 50px 0 0 0;
+}
+input [type="radio"]{
+    display: none;
+}
+.sole {
+    display: flex;
+    transition: transform 0.5s ease;
+    width: 200%;
+}
+.slide-set {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+.thing{
+    padding: 10px;
+    text-align: center;
+    border-radius: 8px;
+    flex: 0 0 30%;
+}
+.stars{
+    color: #DF3A8F;
+    font-size: 30px;
+    margin: 5px 0;
+}
+.thing img{
+    width: 100px;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+#s1:checked ~ .sole {transform: translateX(0%);}
+#s2:checked ~ .sole {transform: translateX(-100%)};
+
+.nick{
+    margin-top: 15px;
+    display: inline-flex;
+    margin-left: 550px;
+
+}
+.nick label{
+    cursor: pointer;
+    color: #312d2d;
+    padding: 8px 12px;
+    /* margin-right:  200px;  */
+    display: inline;
+
+}
+
+/* section 11------------------------------------- */
+.back-section {
+    background: linear-gradient(to right, #C19CF1, #da75a9);
+    color: #312F31;
+    text-align: center;
+    padding: 20px 20px;
+
+}
+
+.back-section h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-transform: capitalize;
+}
+
+.back-section p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+}
+
+.email-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.email-section input[type="email"] {
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    width: 350px;
+    max-width: 90%;
+    border: 0.2rem solid black;
+    margin-bottom: 30px;
+}
+
+/* section 12----------------------------------------- */
+.space {
+    background-image: url('assest/image/pexels-pixabay-40548.jpg');
+    background-size: cover;
+    background-position: center;
+    margin: 40px;
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 400px;
+    position: relative;
+}
+
+.space .skip h1 {
+    color: #ffffff;
+    font-size: 1.9rem;
+}
+
+.space .skip p {
+    color: #1c1b1b;
+    font-size: 1.2rem;
+    text-transform: uppercase;
+}
+
+.space .bot {
+    background-color: #FF64B4;
+    color: #fdfafa;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    border: 0.1rem solid #FF64B4;
+    transition: background 0.3s ease;
+
+}
+
+.space .bot:hover {
+    background-color: transparent;
+}
+
+/* section 13---------------------------------------- */
+.cap-30 {
+    flex: 2;
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 80px;
+    margin: 35px;
+}
+
+.cap-4 {
+    background-color: #FFFFFF;
+    width: 50%;
+    max-width: 500px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.cap-4 img {
+    width: 100%;
+    display: block;
+}
+
+.cap-5 {
+    text-align: center;
+}
+
+.cap-5 p {
+    font-size: 1em;
+    color: #333;
+    padding: 10px;
+    text-transform: uppercase;
+}
+
+.cap-5 .reads {
+    background-color: transparent;
+    color: #FF64B4;
+    padding: 15px 0;
+    font-size: 14px;
+    border: 0.1rem solid #FF64B4;
+    border-radius: 50px;
+    cursor: pointer;
+    width: 50%;
+
+}
+
+.cap-5 .reads:hover {
+    background-color: #FF64B4;
+    color: white;
+}
+
+/* main ----------------------------------------------- */
+.ship {
+    background-color: #F0F8F0;
+    padding: 20px;
+    margin: 0 0 30px 0;
+
+}
+
+/* footer ------------------------------------------ */
+.footer {
+    color: #fff;
+    padding: 50px 0;
+    height: 97%;
+    background: linear-gradient(to right, #be95f3, #FB67B7);
+
+}
+.endup{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+.endlink{
+    color: rgb(81, 77, 77);
+    line-height: 3rem;
+}
+.endout ul {
+    list-style-type: none;
+    padding: 0;
+}
+.endout ul li {
+    margin: 5px 0;
+    line-height: 2rem;
+}
+.endout ul li a {
+color: #7D6997;
+letter-spacing: 0.1rem;
+text-decoration: none;
+}
+.endout ul li a:hover {
+text-decoration: underline;
+}
+.logo img{
+    width: 250px;
+    height: auto;
+}
+.icons {
+    text-align: center;
+    margin-top: 50px;
+}
+.icons i {
+    font-size: 24px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    background: linear-gradient(45deg, #2b2929, #090909);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+.icons i:hover{
+    transform: calc('1.2');
+}
+.footer-last{
+    text-align: center;
+    font-size: 12px;
+    padding: 30px 0 0 0 ;
+
+}
+.footer-last p{
+    color: #413f44;
+    text-decoration: none;
+    font-size: 0.9rem;
+    margin: 5px 0;
+    list-style-type: none;
+    padding: 0;
+}
+.footer-last p:hover{
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
